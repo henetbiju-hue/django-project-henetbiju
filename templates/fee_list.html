@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Fee Structure</h2>
+
+<table border="1">
+    <tr>
+        <th>Course</th>
+        <th>Semester</th>
+        <th>Amount</th>
+        <th>Due Date</th>
+    </tr>
+
+    {% for fee in fees %}
+    <tr>
+        <td>{{ fee.course }}</td>
+        <td>{{ fee.semester }}</td>
+        <td>{{ fee.amount }}</td>
+        <td>{{ fee.due_date }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="4">No fee structures available.</td>
+    </tr>
+    {% endfor %}
+  
+</table>
+<a href="{% url 'student_dashboard' %}" class="btn btn-primary">
+    Back to Dashboard
+</a>
+{% endblock %}

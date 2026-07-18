@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Admin Dashboard</h1>
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Module</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <td>Students</td>
+        <td>{{ students }}</td>
+    </tr>
+    <tr>
+        <td>Departments</td>
+        <td>{{ departments }}</td>
+    </tr>
+    <tr>
+        <td>Courses</td>
+        <td>{{ courses }}</td>
+    </tr>
+    <tr>
+        <td>Semesters</td>
+        <td>{{ semesters }}</td>
+    </tr>
+    <tr>
+        <td>Fee Structures</td>
+        <td>{{ fees }}</td>
+    </tr>
+    <tr>
+        <td>Payments</td>
+        <td>{{ payments }}</td>
+    </tr>
+    <tr>
+        <td>Receipts</td>
+        <td>{{ receipts }}</td>
+    </tr>
+</table>
+{% endblock %}

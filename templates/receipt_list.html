@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Receipts</h2>
+
+<table border="1">
+    <tr>
+        <th>Receipt Number</th>
+        <th>Payment ID</th>
+        <th>Date</th>
+    </tr>
+
+    {% for receipt in receipts %}
+    <tr>
+        <td>{{ receipt.receipt_number }}</td>
+        <td>{{ receipt.payment.id }}</td>
+        <td>{{ receipt.generated_date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<a href="{% url 'student_dashboard' %}" class="btn btn-primary">
+    Back to Dashboard
+</a>
+{% endblock %}
